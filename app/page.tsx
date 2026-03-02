@@ -6,8 +6,7 @@ import MarketCards from "@/components/MarketCards";
 import CryptoTable from "@/components/CryptoTable";
 
 export default function Home() {
-  const [coins, setCoins] = useState([]);
-  const [showTable, setShowTable] = useState(false);
+const [coins, setCoins] = useState<any[]>([]);  const [showTable, setShowTable] = useState(false);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
